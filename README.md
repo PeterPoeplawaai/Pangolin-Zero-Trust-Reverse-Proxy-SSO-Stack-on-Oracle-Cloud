@@ -1,5 +1,7 @@
 # Pangolin Zero-Trust Reverse Proxy & SSO Stack on Oracle Cloud (Ubuntu 24.04)
 
+![Pangolin-Zero-Trust-Cloud-Architecture-Banner](Pangolin-Zero-Trust-Cloud-Architecture.png)
+
 A complete, production-ready deployment guide for **Pangolin** (`fosrl/pangolin`) on an Oracle Cloud Infrastructure (OCI) Ubuntu 24.04 instance. This architecture combines **Traefik**, **Gerbil** (WireGuard gateway), and **Pangolin** (identity-aware reverse proxy & SSO dashboard) to protect self-hosted applications like **Open WebUI** and **n8n** behind centralized Single Sign-On (SSO) and Time-Based One-Time Password (TOTP) 2FA.
 
 ---
